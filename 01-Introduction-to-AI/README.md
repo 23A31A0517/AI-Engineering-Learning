@@ -83,3 +83,15 @@ My next learning topics:
 **Learning Journey:** AI Engineering & Intelligent Systems
 
 *This repository documents my learning, experiments and practical understanding of Artificial Intelligence.*
+
+
+---
+
+## 📚 Study Material
+
+- [Download Introduction to Artificial Intelligence (PDF)](Introduction-to-AI.pdf)
+
+## 🧪 Practical Experiments
+
+Coming soon! Practical implementations will be added as I progress through my AI learning journey.
+
